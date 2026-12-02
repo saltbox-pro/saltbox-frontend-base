@@ -20,17 +20,17 @@ export function MenuSettingsFooter({
   canSave = false,
   isSaving = false,
 }: MenuSettingsFooterProps) {
-  const { t } = useTranslation();
+  const { t: tCommon } = useTranslation("common");
 
   return (
     <Flex className={styles.footer} justify="space-between" gap="small">
       <Button disabled={!onReset || !canReset || isSaving} onClick={onReset}>
-        {t("menu-settings.reset-button")}
+        {tCommon("actions.reset")}
       </Button>
       <Flex gap="small">
-        <Button onClick={onCancel}>{t("menu-settings.cancel-button")}</Button>
+        <Button onClick={onCancel}>{tCommon("actions.cancel")}</Button>
         <Button type="primary" loading={isSaving} disabled={!onSave || !canSave} onClick={onSave}>
-          {t("menu-settings.save-button")}
+          {tCommon("actions.save")}
         </Button>
       </Flex>
     </Flex>

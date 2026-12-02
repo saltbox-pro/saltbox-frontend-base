@@ -19,11 +19,7 @@
   "menu-settings": {
     "title": "Menu settings",
     "description": "Select the items to show in the sidebar. The rest will be available under \"More\"",
-    "reset-button": "Reset",
-    "cancel-button": "Cancel",
-    "save-button": "Save",
     "load-error": "Failed to load menu settings. Please try again later",
-    "retry-button": "Retry",
     "save-error": "Failed to save menu settings. Please try again",
     "drag-handle": "Move \"{{label}}\" (Alt+↑/↓)"
   },

@@ -95,6 +95,7 @@ function MenuSettingsForm({ menuStore, locale, onClose }: MenuSettingsBodyProps)
 
 const MenuSettingsContent = observer(({ menuStore, locale, onClose }: MenuSettingsBodyProps) => {
   const { t } = useTranslation();
+  const { t: tCommon } = useTranslation("common");
   const state = getMenuSettingsState(menuStore);
 
   if (state === "ready") {
@@ -110,7 +111,7 @@ const MenuSettingsContent = observer(({ menuStore, locale, onClose }: MenuSettin
           message={t("menu-settings.load-error")}
           action={
             <Button size="small" onClick={() => menuStore.retryLayoutLoad()}>
-              {t("menu-settings.retry-button")}
+              {tCommon("actions.retry")}
             </Button>
           }
         />
