@@ -60,7 +60,7 @@
     "webpack-merge": "^5.8.0"
   },
   "dependencies": {
-    "@saltbox/saltbox-frontend-common": "^0.8.7",
+    "@saltbox/saltbox-frontend-common": "^0.8.8",
     "antd": "5.29.3",
     "copy-webpack-plugin": "^13.0.1",
     "i18next": "^25.5.0",
