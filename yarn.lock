@@ -1659,7 +1659,8 @@
 
 "@saltbox/saltbox-frontend-common@^0.8.8":
   version "0.8.8"
-  resolved "https://dev.saltbox.pro/api/v4/projects/70/packages/npm/@saltbox/saltbox-frontend-common/-/@saltbox/saltbox-frontend-common-0.8.8.tgz"
+  resolved "https://dev.saltbox.pro/api/v4/projects/70/packages/npm/@saltbox/saltbox-frontend-common/-/@saltbox/saltbox-frontend-common-0.8.8.tgz#531ae90939ba6a59ce21fe04b2cc1aeefac41b34"
+  integrity sha512-TyCwbQiDgliaaX6/BZgVbQSZNhFkxGKQS1/L7Z0IiZxiv2AKT57xHlJqtWWizBKH0c6Z9j1DYpsM5OkmrW/OHQ==
   dependencies:
     "@material-symbols-svg/metadata" "^0.14.0"
     "@material-symbols/font-300" "^0.47.6"
