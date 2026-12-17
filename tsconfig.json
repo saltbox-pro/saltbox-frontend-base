@@ -14,5 +14,5 @@
       "antd/*": ["./node_modules/antd/*"]
     }
   },
-  "include": ["src/**/*"]
+  "include": ["src/**/*", "jest.setup.ts"]
 }
